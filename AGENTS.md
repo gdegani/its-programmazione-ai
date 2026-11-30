@@ -60,6 +60,10 @@ there, then run `npm run sync:agents` in both repositories.
   `hideInToc: true`. Do not use `layout: table-of-contents`: it adds a second, unfiltered list.
 * Each lesson file starts with a `layout: cover` slide whose heading is the lesson title shown in the table of contents. Every other slide
   of the lesson has `level: 2` in its frontmatter: run `node scripts/set-slide-level.mjs <file> --write` after adding slides.
+* Lessons follow the TBR (Training from the Back of the Room) 4C model: a "Connessioni" activity right after the cover (the first lesson of
+  a course has none), the concepts, concrete practice in pairs, and a "Conclusioni" activity as the last slide. Connections recall the
+  previous lesson with a short exercise done without the slides, using only topics already covered; conclusions reuse the template of
+  lesson 1 of `its-programmazione`, changing the "explain to your partner" item to the lesson topic.
 * In a slide's frontmatter, leave a blank line before the closing `---`, otherwise markdownlint reads the last key as a heading.
 * Leave a blank line between HTML lines (such as `<br>`) and a following Mermaid or `$$` block, otherwise the block is shown as plain text.
 
@@ -78,7 +82,7 @@ there, then run `npm run sync:agents` in both repositories.
 
 * `master` is protected and publishes the slides on GitHub Pages: work on a branch and open a pull request.
 * When the user says "deploy", push the branch, open a pull request and merge it into `master`. Never push or merge otherwise.
-* The revision plan for both courses is `../PIANO_REVISIONE_v2.md`, in the workspace folder that contains the two repositories: read it
+* The revision plan for both courses is `../PIANO_REVISIONE_v4.md`, in the workspace folder that contains the two repositories: read it
   before working on course content and update its checkboxes and decisions when a phase is done.
 * AI assistant configuration: `AGENTS.md` is the only source of instructions; `CLAUDE.md` and `.github/copilot-instructions.md` only
   point to it. Project skills live in `.agents/skills/` (`.claude/skills` links there).
