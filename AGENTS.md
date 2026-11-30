@@ -63,7 +63,8 @@ there, then run `npm run sync:agents` in both repositories.
 * Lessons follow the TBR (Training from the Back of the Room) 4C model: a "Connessioni" activity right after the cover (the first lesson of
   a course has none), the concepts, concrete practice in pairs, and a "Conclusioni" activity as the last slide. Connections recall the
   previous lesson with a short exercise done without the slides, using only topics already covered; conclusions reuse the template of
-  lesson 1 of `its-programmazione`, changing the "explain to your partner" item to the lesson topic.
+  lesson 1 of `its-programmazione`, changing the "explain to your partner" item to the lesson topic. An existing
+  end-of-lesson "Riepilogo" stays as the last slide, after the Conclusioni, as a comparison slide.
 * In a slide's frontmatter, leave a blank line before the closing `---`, otherwise markdownlint reads the last key as a heading.
 * Leave a blank line between HTML lines (such as `<br>`) and a following Mermaid or `$$` block, otherwise the block is shown as plain text.
 
