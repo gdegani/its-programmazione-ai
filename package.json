@@ -36,7 +36,7 @@
   },
   "homepage": "https://github.com/gdegani/its-programmazione-ai#readme",
   "devDependencies": {
-    "@slidev/types": "^53.2.1",
+    "@slidev/types": "^53.5.1",
     "playwright-chromium": "^1.66.0"
   },
   "allowScripts": {
